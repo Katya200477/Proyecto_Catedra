@@ -1,0 +1,83 @@
+/* ===== La Mordida - hoja de estilos externa ===== */
+/* Base: colores y tipografía tomados del diseño de Figma */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background-color: #1b1b1b;
+  color: #ffffff;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* ----- Encabezado y barra de navegación (igual en todas las páginas) ----- */
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  padding: 0 64px;
+  background-color: #141414;
+  border-bottom: 2px solid #f5a623;
+}
+.logo { color: #f5b921; font-weight: 700; font-size: 18px; text-decoration: none; }
+nav a { color: #ffffff; font-size: 13px; font-weight: 600; text-decoration: none; margin-left: 24px; }
+nav a.activo { color: #f5b921; }
+#icono-menu { display: none; color: #f5b921; font-size: 28px; }
+
+/* ----- Contenido principal ----- */
+main { padding: 56px 64px; }
+.etiqueta { display: inline-block; background-color: #e8334f; font-size: 11px; font-weight: 600; padding: 6px 12px; }
+.sobretitulo { color: #f5b921; font-size: 11px; font-weight: 600; letter-spacing: 1px; margin: 0 0 8px; }
+.titulo-caja { display: inline-block; background-color: #f5b921; color: #1b1b1b; font-size: 44px; margin: 20px 0 12px; padding: 8px 16px; }
+.titulo-pagina { color: #f5b921; font-size: 44px; margin: 0 0 8px; }
+.frase { color: #dddddd; font-size: 18px; margin: 0 0 24px; }
+h2 { color: #f5b921; font-size: 22px; margin: 40px 0 16px; }
+
+/* Botones */
+.boton { display: inline-block; font-size: 13px; font-weight: 600; text-decoration: none; padding: 14px 28px; margin-right: 12px; }
+.rojo { background-color: #e8334f; color: #ffffff; border: 2px solid #e8334f; }
+.borde { color: #f5b921; border: 2px solid #f5b921; }
+
+/* Tarjetas de platos */
+.platos { display: flex; gap: 16px; }
+.tarjeta { flex: 1; background-color: #141414; border: 1px solid #5a4a14; padding: 8px; }
+.tarjeta img { display: block; width: 100%; height: 160px; object-fit: cover; background-color: #2a2a2a; }
+.tarjeta h3 { color: #f5b921; font-size: 15px; margin: 12px 0 4px; }
+.tarjeta p { color: #cccccc; font-size: 12px; margin: 0 0 8px; }
+
+/* ----- Página Reservar ----- */
+.reserva { display: flex; gap: 24px; margin-top: 24px; }
+form { flex: 2; background-color: #141414; border: 1px solid #5a4a14; padding: 24px; }
+.fila { display: flex; gap: 16px; margin-bottom: 16px; }
+.campo { flex: 1; display: flex; flex-direction: column; }
+.campo label { font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+.campo input, .campo textarea {
+  background-color: #2a2a2a; border: 1px solid #444444; color: #ffffff;
+  font-family: inherit; font-size: 13px; padding: 12px;
+}
+button { width: 100%; background-color: #e8334f; color: #ffffff; border: 0; font-family: inherit; font-size: 13px; font-weight: 600; padding: 14px; }
+.nota { flex: 1; align-self: flex-start; background-color: #262622; padding: 24px; }
+.nota h3 { color: #f5b921; font-size: 20px; margin: 0 0 12px; }
+.nota p { font-size: 13px; color: #dddddd; }
+
+/* ----- Pie de página ----- */
+footer { text-align: center; font-size: 11px; color: #bbbbbb; padding: 24px; border-top: 1px solid #333333; }
+
+/* ===== Responsivo: tablet (hasta 768 px) ===== */
+@media (max-width: 768px) {
+  .barra { padding: 0 40px; }
+  nav a { font-size: 11px; margin-left: 14px; }
+  main { padding: 40px; }
+  .reserva { flex-direction: column; }
+}
+
+/* ===== Responsivo: smartphone (hasta 480 px) ===== */
+@media (max-width: 480px) {
+  .barra { padding: 0 20px; }
+  nav { display: none; }
+  #icono-menu { display: block; }
+  main { padding: 32px 20px; }
+  .titulo-caja, .titulo-pagina { font-size: 32px; }
+  .platos { flex-direction: column; }
+  .fila { flex-direction: column; }
+  .boton { display: block; text-align: center; margin: 0 0 12px; }
+}

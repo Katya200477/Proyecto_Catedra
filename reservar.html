@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Mordida | Reservar mesa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="logo" href="index.html">★ LA MORDIDA</a>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="menu.html">MENÚ</a>
+      <a href="galeria.html">GALERÍA</a>
+      <a href="reservar.html" class="activo">RESERVAR</a>
+      <a href="nosotros.html">NOSOTROS</a>
+      <a href="contacto.html">CONTACTO</a>
+    </nav>
+    <span id="icono-menu">☰</span>
+  </header>
+
+  <main>
+    <section>
+      <p class="sobretitulo">TE GUARDAMOS UN LUGAR</p>
+      <h1 class="titulo-pagina">RESERVA TU MESA</h1>
+      <p class="frase">Cuéntanos cuándo vienes y con quién compartes la mesa.</p>
+    </section>
+
+    <div class="reserva">
+      <!-- Formulario de reserva -->
+      <form action="#" method="post">
+        <div class="fila">
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Tu nombre">
+          </div>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" placeholder="tu@correo.com">
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" placeholder="Tu número de contacto">
+          </div>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha">
+          </div>
+          <div class="campo">
+            <label for="hora">Hora</label>
+            <input type="time" id="hora">
+          </div>
+          <div class="campo">
+            <label for="personas">Personas</label>
+            <input type="number" id="personas" placeholder="2 personas">
+          </div>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label for="mensaje">¿Algo que debamos saber?</label>
+            <textarea id="mensaje" rows="3" placeholder="Alergias, celebraciones o solicitudes especiales"></textarea>
+          </div>
+        </div>
+        <button type="submit">SOLICITAR RESERVA</button>
+      </form>
+
+      <aside class="nota">
+        <h3>NOS VEMOS EN LA MESA</h3>
+        <p>Tu solicitud queda sujeta a confirmación del restaurante.</p>
+        <p>Si tienes alguna petición especial, inclúyela en tu reserva.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>© LA MORDIDA · SAN SALVADOR</footer>
+</body>
+</html>
